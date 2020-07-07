@@ -15,6 +15,7 @@
 ![4](https://user-images.githubusercontent.com/62318591/86693032-8460f300-c034-11ea-8505-4f713191c541.png)
 
 Setelah itu kita bisa mengaksesnya melalui http://localhost:8080
+
 5.kemudian kita membuat tampilan awal halaman di folder App/view kita kasih nama login.php kemudian masukan kode seperti berikut :
 
 ![5](https://user-images.githubusercontent.com/62318591/86693038-85922000-c034-11ea-8734-38565a64ef5f.png)
@@ -47,6 +48,7 @@ Selain itu kita juga buat file baru untuk menampung 3 file di atas,kita beri nam
 
 Untuk title sebagai judul halaman sedangkan untuk tampilnya tersebut memanggil login.php
 Kemudian echo view untuk menampilkan semua file wrapper yang di dalamnya ada header,footer,content,sedangkan $data di gunakan untuk mengirimkan data ke wrapper.
+
 8.jangan lupa konfigurasi di bagian folder App/Config/routernya seperti berikut :
 
 ![8](https://user-images.githubusercontent.com/62318591/86693097-92af0f00-c034-11ea-8d99-0983f844dd8a.png)

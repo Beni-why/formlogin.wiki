@@ -70,16 +70,19 @@ Kemudian echo view untuk menampilkan semua file wrapper yang di dalamnya ada hea
 ![12](https://user-images.githubusercontent.com/62318591/86693134-9b9fe080-c034-11ea-9b82-ea29d4f4481a.png)
 
 Urlnya kita copy dari alamat web kita,sedangkan indexpage kita kososngkan.
+
 13.selanjutnya kita konfigurasu databasenya di folder App/config/database.php
 
 ![13](https://user-images.githubusercontent.com/62318591/86693137-9c387700-c034-11ea-9bb0-09a62febea89.png)
 
 Hostname nya localhost,usernamenya root,passwordnya kita kosongkan,databasenya kita mengarah ke database yang sudah kita buat,yaitu praktikum.
+
 14.jangan lupa file env kita rubah seperti berikut :
 
 ![14](https://user-images.githubusercontent.com/62318591/86693141-9d69a400-c034-11ea-99e9-c745d098cea6.png)
 
 Environmentnya kita ganti development kemudian save dengan nama .env
+
 15.kemudian kita akan membuat peringatan atau alert apabila kita login menggunakan email yang tidak terdaftar atau passwordnya tidak terdaftar maka ada peringatan email atau password tidak terdaftar dan halaman web tetap berada di tampilan yang sama,pertama kita tambahkan codingan pengecekan ke database di file login.php ,untuk codingannya seperti berikut :
 
 ![15](https://user-images.githubusercontent.com/62318591/86693145-9e9ad100-c034-11ea-81b2-8667271298a5.png)
@@ -93,6 +96,7 @@ Environmentnya kita ganti development kemudian save dengan nama .env
 ![17](https://user-images.githubusercontent.com/62318591/86693164-a195c180-c034-11ea-9283-d71837249407.png)
 
 Maka akan muncul peringatan seperti di atas.
+
 18.kita coba untuk inputkan manual email dan password di database kita seperti berikut :
  
 ![18](https://user-images.githubusercontent.com/62318591/86693170-a35f8500-c034-11ea-99ca-9f9b54a31cbe.png)
@@ -102,6 +106,7 @@ Maka akan muncul peringatan seperti di atas.
 ![19](https://user-images.githubusercontent.com/62318591/86693178-a5294880-c034-11ea-90be-2dbc1a384d7d.png)
 
 Disini jika sudah berhasil masuk maka kita arahkan ke file index.html,untuk codingan di index html bisa kalian vareasi sesuka hati saja.Untuk letak file index.html nya berada di folder public.
+
 20.setelah itu kita akan coba untuk membuat register,agar kita bisa mendaftarkan email tanpa harus menginputkan manual ke database,pertama kita buat fiile register di folder view seperti berikut :
 
 ![20](https://user-images.githubusercontent.com/62318591/86693184-a65a7580-c034-11ea-8ac7-2ae5dfa728be.png)
@@ -117,6 +122,7 @@ Disini jika sudah berhasil masuk maka kita arahkan ke file index.html,untuk codi
 ![22](https://user-images.githubusercontent.com/62318591/86693215-ac505680-c034-11ea-8453-d4993e8e5e10.png)
 
 Ini nanti jika sudah terdaftar maka akan muncul pemberitahuan registrasi berhasil.
+
 23.kita coba daftar :
 
 ![23](https://user-images.githubusercontent.com/62318591/86692996-7c08b800-c034-11ea-8b33-5ffdee10206f.png)
